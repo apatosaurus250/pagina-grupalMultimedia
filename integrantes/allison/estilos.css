@@ -322,6 +322,35 @@ footer p {
 }
 
 
+/* ===== REDES SOCIALES ===== */
+
+.redes-sociales {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin-top: 15px;
+}
+
+.redes-sociales a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.redes-sociales img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+    border-radius: 0;
+    transition: transform 0.3s ease;
+}
+
+.redes-sociales img:hover {
+    transform: scale(1.2);
+}
+
+
 @media (max-width: 600px) {
 
     header {
@@ -359,6 +388,5 @@ footer p {
     .canvas-contenedor {
         margin: 15px auto;
     }
-
 
 }
